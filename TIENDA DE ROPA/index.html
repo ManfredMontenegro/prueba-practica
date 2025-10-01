@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>XTREET - Moda Urbana y Racing</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="header-bg"></div>
+    <div class="header-content">
+      <img
+        src="c:\Users\Emmanuel\Documents\Pagina\Diseño\isotipos-20250929T010047Z-1-001\isotipos\png\isotipo morado.png"
+         src="c:\Users\Emmanuel\Documents\Pagina\Diseño\Isologotipos-20250929T005951Z-1-001\Isologotipos\png\isologotipo morado.png"
+        class="logo"
+        id="logo"
+        onerror="this.src='https://via.placeholder.com/256x256/000/fff?text=XTREET'"
+      />
+      <img src="c:\Users\Emmanuel\Documents\Pagina\Diseño\Isologotipos-20250929T005951Z-1-001\Isologotipos\png\isologotipo morado.png" alt="XTREET" class="brand-logo" />
+      <p class="tagline">Streetwear | Racing | Urban</p>
+    </div>
+    <nav class="tabs-nav">
+      <div class="container">
+        <ul class="tabs-list">
+          <li><button class="tab-link active" data-tab="inicio">Inicio</button></li>
+          <li><button class="tab-link" data-tab="productos">Productos</button></li>
+          <li>
+            <button class="tab-link" data-tab="carrito"
+              >Carrito (<span id="cartTabCount">0</span>)</button
+            >
+          </li>
+          <li><button class="tab-link" data-tab="contacto">Contacto</button></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  
+  <button class="quick-cart-btn" id="quickCartBtn" title="Ir al carrito">
+    🛒 <span id="quickCartCount">0</span>
+  </button>
+
+
+  <div class="tabs-content">
+   
+    <main class="main tab-section active" id="inicio">
+      <section class="about">
+        <div class="container">
+          <h2>Bienvenido a XTREET</h2>
+          <p>
+            Moda urbana inspirada en streetwear y racing. Diseñamos y
+            comercializamos sudaderas, camisetas y gorras personalizadas con un
+            toque de velocidad y estilo callejero.
+          </p>
+        </div>
+      </section>
+    </main>
+
+
+    <main class="main tab-section" id="productos">
+      <section class="products">
+        <div class="container">
+          <h2 class="section-title">Colección XTREET</h2>
+          <p class="section-desc">
+            Sudaderas, camisetas y gorras personalizadas. Calidad premium con
+            diseños exclusivos.
+          </p>
+          <div class="products-grid">
+         
+            <div class="product-card">
+              <img
+                src="c:\Users\Emmanuel\Downloads\Gemini_Generated_Image_nbb4zrnbb4zrnbb4.png"
+                alt="Sudadera XTREET Racing"
+                class="product-img"
+                onerror="this.src='https://via.placeholder.com/300x250/111/fff?text=Sudadera'"
+              />
+              <h3 class="product-title">Sudadera Racing Pro</h3>
+              <p class="product-desc">
+                Sudadera oversized con gráficos de automovilismo y capucha
+                ajustable. Material: Algodón 100%.
+              </p>
+              <p class="product-price">₡22000</p>
+              <button
+                class="btn product-btn"
+                title="Añadir al carrito"
+                onclick="addToCart({
+                  id: 'sudadera-001',
+                  name: 'Sudadera Racing Pro',
+                  price: 45.0,
+                  image: 'c:\Users\Emmanuel\Downloads\Gemini_Generated_Image_nbb4zrnbb4zrnbb4.png',
+                  description:
+                    'Sudadera oversized con gráficos de automovilismo y capucha ajustable. Material: Algodón 100%.'
+                })"
+              >
+                🛒 Añadir al carrito
+              </button>
+            </div>
+
+         
+            <div class="product-card">
+              <img
+                src="c:\Users\Emmanuel\Downloads\Gemini_Generated_Image_gsakslgsakslgsak.png"
+                alt="Camiseta XTREET Urban"
+                class="product-img"
+                onerror="this.src='https://via.placeholder.com/300x250/111/fff?text=Camiseta'"
+              />
+              <h3 class="product-title">Camiseta Urban Street</h3>
+              <p class="product-desc">
+                Camiseta slim fit con prints callejeros y logos minimalistas.
+                Disponible en múltiples colores.
+              </p>
+              <p class="product-price">₡12500</p>
+              <button
+                class="btn product-btn"
+                title="Añadir al carrito"
+                onclick="addToCart({
+                  id: 'camiseta-001',
+                  name: 'Camiseta Urban Street',
+                  price: 12500,
+                  image: 'c:\Users\Emmanuel\Downloads\Gemini_Generated_Image_gsakslgsakslgsak.png',
+                  description:
+                    'Camiseta slim fit con prints callejeros y logos minimalistas. Disponible en múltiples colores.'
+                })"
+              >
+                🛒 Añadir al carrito
+              </button>
+            </div>
+
+            <!-- Producto 3 -->
+            <div class="product-card">
+              <img
+                src="c:\Users\Emmanuel\Downloads\Gemini_Generated_Image_fgua93fgua93fgua.png"
+                alt="Gorra XTREET Snapback"
+                class="product-img"
+                onerror="this.src='https://via.placeholder.com/300x250/111/fff?text=Gorra'"
+              />
+              <h3 class="product-title">Gorra Snapback Custom</h3>
+              <p class="product-desc">
+                Gorra ajustable con bordados personalizados inspirados en
+                racing. Ajuste snapback ergonómico.
+              </p>
+              <p class="product-price">₡7500</p>
+              <button
+                class="btn product-btn"
+                title="Añadir al carrito"
+                onclick="addToCart({
+                  id: 'gorra-001',
+                  name: 'Gorra Snapback Custom',
+                  price: 20.0,
+                  image: 'c:\Users\Emmanuel\Downloads\Gemini_Generated_Image_fgua93fgua93fgua.png',
+                  description:
+                    'Gorra ajustable con bordados personalizados inspirados en racing. Ajuste snapback ergonómico.'
+                })"
+              >
+                🛒 Añadir al carrito
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+  
+    <section class="tab-section" id="carrito">
+      <div class="container">
+        <h2 class="section-title">Tu Carrito de Compras</h2>
+        <button
+          class="close-tab-btn"
+          onclick="switchTab('productos')"
+          title="Volver a productos"
+        >
+          ← Volver a Productos
+        </button>
+
+        <div class="cart-content">
+          <div class="cart-items" id="cartItems">
+            <p class="empty-cart-message">
+              Tu carrito está vacío. <a href="#" onclick="switchTab('productos')"
+                >¡Ve a comprar!</a
+              >
+            </p>
+          </div>
+
+          <div class="cart-summary">
+            <div class="cart-total">
+              <strong>Total: ₡;<span id="cartTotal">0.00</span></strong>
+            </div>
+
+            <div class="cart-actions">
+              <button class="btn continue-shopping" onclick="switchTab('productos')">
+                Seguir Comprando
+              </button>
+              <button class="btn checkout-btn" id="checkoutBtn">Finalizar Compra</button>
+              <button class="btn clear-cart-btn" onclick="shoppingCart.clearCart()">
+                Vaciar Carrito
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact tab-section" id="contacto">
+      <div class="container">
+        <h2>Contáctanos</h2>
+        <form id="contactForm" class="form" novalidate>
+          <div class="form-group">
+            <input type="text" id="name" name="name" placeholder="Nombre" required />
+            <span class="error" id="nameError"></span>
+          </div>
+          <div class="form-group">
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Email"
+              required
+              pattern="^[^\s@]+@[^\s@]+\.[^\s@]+$"
+            />
+            <span class="error" id="emailError"></span>
+          </div>
+          <div class="form-group">
+            <textarea
+              id="message"
+              name="message"
+              placeholder="Mensaje"
+              rows="4"
+              required
+            ></textarea>
+            <span class="error" id="messageError"></span>
+          </div>
+          <button type="submit" class="btn">Enviar</button>
+          <p id="status" class="status"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 XTREET. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
